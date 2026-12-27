@@ -30,3 +30,4 @@ This repository provides constructive, axiom-free Coq 8.18.0 models demonstratin
 - Assumes soundness of the Coq 8.18.0 kernel and `coqchk` verifier.
 - Makes no statistical or empirical claims about LLM translation accuracy.
 - Provides no executable runtime monitor, resource/timing bounds, or physical actuation enforcement.
+- Checksum parity: 9-file checksum note recorded in README.md (v3.11 hygiene; v0.1.0 tag untouched).
