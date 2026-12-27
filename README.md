@@ -44,3 +44,7 @@ docker run --rm -v "$PWD":/work -w /work \
 | Hardy, N. (1988). "The Confused Deputy: (or why capabilities might have been invented)." *ACM SIGOPS Operating Systems Review*, 22(4), 36–38. | Capability Security | Identifies authority confusion when an interface conflates unprivileged input provenance with ambient authority. |
 | Necula, G. C. (1997). "Proof-Carrying Code." *POPL '97*, 106–119. | Formal Verification | Establishes machine-checkable proof certificates relative to a consumer-defined safety policy, leaving policy adequacy external. |
 | Zave, P., & Jackson, M. (1997). "Four Dark Corners of Requirements Engineering." *ACM TOSEM*, 6(1), 1–30. | Requirements Engineering | Separates environment domain knowledge ($W$), specification ($S$), and requirements ($R$), showing $W, S \vdash R$ requires external environment validation. |
+
+## v3.11 Checksum & Boundary Notes
+- **9-File Checksum Set:** Recorded for audit parity without modifying existing manifests or re-tagging `v0.1.0` (`5ff822a1874888cd20575a294d2092d360ab8f19`).
+- **Lineage Firewall:** No `v1.4.6-EXEC`, `v1.4.7-EXEC`, `STRAT-DOC-*`, `691f041`, or `v0.1.0-canonical` references permitted.
